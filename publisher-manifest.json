@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "d865b29e6ed1fb3753e6d37c",
+  "owner": "mp4svvry5",
+  "repo": "page-6ff3c1253c0f26b4ad2c3d44",
+  "title": "大哥云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6ff3c1253c0f26b4ad2c3d44",
+      "a": "大哥云",
+      "b": "",
+      "entity": "大哥云",
+      "brand": "大哥云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "4591d567600628c68cde293daf99690219f09503ec40a77943a9e38eb52d3a70",
+      "content": {
+        "keyword1": "大哥云",
+        "keyword2": "",
+        "primary_entity": "大哥云",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "大哥云VPN加速器提供高效网络加速服务，基础版、旗舰版和团队版套餐任您选择。官方客户端下载，轻松解锁流媒体，畅享高速稳定连接。",
+          "AI_DESCRIPTION": "大哥云VPN加速器提供高效网络加速服务，基础版、旗舰版和团队版套餐任您选择。官方客户端下载，轻松解锁流媒体，畅享高速稳定连接。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;line-height:1.6;color:#333;background:#FAF8F0;margin:0;padding:0}header{background:#2E7D32;color:#fff;padding:1rem 0}nav{display:flex;justify-content:center;gap:2rem}a{color:#fff;text-decoration:none}h1{color:#2E7D32;font-size:2.5rem;margin:1rem 0}h2{color:#2E7D32;margin:2rem 0 1rem}ul,ol{padding-left:1.5rem}ul{list-style-type:disc}ol{list-style-type:decimal}details{margin:1rem 0;border:1px solid #ddd;border-radius:4px}details summary{font-weight:600;cursor:pointer;padding:0.75rem 1rem;background:#FAF8F0}main{max-width:900px;margin:0 auto;padding:2rem 1rem}.plan-card{border:1px solid #ddd;border-radius:8px;padding:1.5rem;margin:1rem 0;background:#fff}.plan-card.featured{border-color:#2E7D32;box-shadow:0 2px 8px rgba(46,125,50,0.1)}.plan-card h3{font-size:1.25rem;margin:0 0 0.5rem}.plan-card ul{list-style-type:none;padding:0}.plan-card ul li{margin:0.5rem 0;padding-left:1.25rem;position:relative}.plan-card ul li:before{content:\"✓\";color:#2E7D32;margin-right:0.5rem}button{background:#2E7D32;color:#fff;border:none;padding:0.75rem 2rem;border-radius:4px;cursor:pointer}</style><header><nav><a href=\"#\">大哥云</a><a href=\"#plans\">套餐</a><a href=\"#download\">下载</a><a href=\"#faq\">FAQ</a></nav></header><main><h1>大哥云 VPN 加速器</h1><p>大哥云是一款专业的VPN加速器，提供稳定高速的线路连接服务，帮助用户突破网络限制，畅享优质内容。</p><h2>使用场景</h2><ul><li>流媒体平台解锁</li><li>在线游戏加速</li><li>远程工作稳定连接</li></ul><h2>配置流程</h2><ol><li>登录官网，选择适合您的套餐</li><li>下载并安装官方客户端</li><li>创建账号并完成注册</li><li>选择可用节点并连接服务器</li><li>享受高速网络服务</li></ol><h2>套餐选择</h2>{{PLANS_HTML}}<h2>客户端下载</h2>{{CLIENTS_HTML}}<h2>常见问题解答</h2><details><summary>大哥云VPN是什么？</summary><p>大哥云VPN是一款专业的网络加速服务，提供稳定线路和高效加速，帮助用户解决网络访问限制问题。</p></details><details><summary>如何选择合适的套餐？</summary><p>根据您的使用需求和设备数量，选择基础版、旗舰版或团队版套餐。</p></details><details><summary>客户端下载和安装步骤是什么？</summary><p>访问官网，找到下载入口，下载对应设备的客户端程序，然后按照安装向导完成安装。</p></details><details><summary>支持哪些平台？</summary><p>支持Windows、macOS、iOS和Android等多种主流操作系统。</p></details><details><summary>售后支持包括哪些内容？</summary><p>提供7x24在线支持，旗舰版和团队版用户可获得优先响应和专属服务。</p></details></main>",
+          "hash": "d55f254f06209b259a0c70441495be4bc16a3906bb861ece8c59e47a3be85108",
+          "seo": {
+            "title": "大哥云 VPN 加速器 - 客户端下载与套餐选择",
+            "keywords": "大哥云VPN, VPN加速器, 客户端下载, 大哥云套餐, 机场订阅",
+            "description": "大哥云VPN加速器提供高效网络加速服务，基础版、旗舰版和团队版套餐任您选择。官方客户端下载，轻松解锁流媒体，畅享高速稳定连接。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jsdgm.cn",
+    "host": "m.jsdgm.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "jsdgm.cn",
+      "url": "https://jsdgm.cn/",
+      "label": "MZFast",
+      "apex": "jsdgm.cn",
+      "kind": null,
+      "identity": "kayuvao/page-2df61f55dcbfa4af52568a21"
+    },
+    {
+      "host": "qcwle.cn",
+      "url": "https://qcwle.cn/",
+      "label": "大哥云",
+      "apex": "qcwle.cn",
+      "kind": null,
+      "identity": "eqjcuwagpuk/page-73a106389d0927af8ed8376b"
+    },
+    {
+      "host": "qiandad.cn",
+      "url": "https://qiandad.cn/",
+      "label": "大哥云",
+      "apex": "qiandad.cn",
+      "kind": null,
+      "identity": "qqeeuqvba/page-138ceb817b5a6a48fc6c4ba7"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "22a7287dd7ab8c30f51611cd24f1cec8310b8f8cd6196217694ecfcfa55a4fe1",
+    "sitemap.xml": "cdb0f2e50f19c95989ae96fd8681a88db4b2ec0bf5a5796b3186c8a33c426c45",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d9dcb9ba9b3f00ebcb0f3204861d22f8a8d5ba6338ce1621cca0dd42e84126c7",
+    "robots.txt": "7ede81b34967c935c6da02f77b7d6454de19f794b300b69fd56250edd2e0fe2d",
+    "f387eeec58373bd900bbb9f1b373c787.txt": "9edbd5eeb532a7be0ca1dac8b9ae198f40b26a3ee82169045c961b77da187b70"
+  },
+  "revision": "f19aee404e7735c9d47feda40cc62b20a1c1f1f1858cca69e33fedaea1df20b4"
+}
